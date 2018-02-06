@@ -1,0 +1,2 @@
+Welcome to the 20180206 wiki!
+git add readme.txt 出现问题了
